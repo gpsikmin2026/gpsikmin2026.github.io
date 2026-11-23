@@ -1,8 +1,8 @@
 {
-  "version": "1.9.1",
-  "sha256": "aa759892d693206988f5096cd9628e8c9eea40343edb0e62e5f9810afc9ad64a",
-  "sig": "z7Hl+tjz7CO3hk2dsnZp4EzD9eGBm3QgOoQxXEEqKjqsio0FjfnZLU/92gVxwaBBlbHf3O9NfvDgm/NKu1YABA==",
-  "changelog": "1.9.1：修正標記/路線儲存（防拔電寫壞、標記載入失敗不再蓋掉舊標記、存檔失敗會提示、路線清單依時間排序）",
+  "version": "1.9.2",
+  "sha256": "ad1bd03aad341dfc22c1b15ae180ad87096fa9c7cae8b1b17439d4a3c3f76424",
+  "sig": "KuhTPZoho+hiRsZU8FhEeay2GF9VqFbMsCQZI8/In8Hde2cQ/4h8WTFYkjzTkQPX7N26NTgiCHTr5KZ4NLmuAA==",
+  "changelog": "1.9.2：功能說明補充標記/路線儲存說明與「切換至 GPSokemon」按鈕",
   "url": "https://gpsikmin2026.github.io/update/pikmin_web.enc",
   "enc": true
 }
