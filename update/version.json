@@ -1,8 +1,8 @@
 {
-  "version": "1.9.2",
-  "sha256": "ad1bd03aad341dfc22c1b15ae180ad87096fa9c7cae8b1b17439d4a3c3f76424",
-  "sig": "KuhTPZoho+hiRsZU8FhEeay2GF9VqFbMsCQZI8/In8Hde2cQ/4h8WTFYkjzTkQPX7N26NTgiCHTr5KZ4NLmuAA==",
-  "changelog": "1.9.2：功能說明補充標記/路線儲存說明與「切換至 GPSokemon」按鈕",
+  "version": "1.10.0",
+  "sha256": "e1ad4e4fa206e3301466c7da21325ce3f2082499a8145596b24ecc75567b850e",
+  "sig": "KpP07TZnDCwYYKQsetXmTfp9jCZwxmJ1VH/oTATXzZzUhd3cxNOfP96QoB/uHNiOG9FWrF3qtOgBnDsyupOECw==",
+  "changelog": "路線分頁新增「貼座標」：貼上一串座標自動產生路線",
   "url": "https://gpsikmin2026.github.io/update/pikmin_web.enc",
   "enc": true
 }
