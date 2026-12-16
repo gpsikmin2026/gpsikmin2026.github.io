@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
-  "sha256": "e1ad4e4fa206e3301466c7da21325ce3f2082499a8145596b24ecc75567b850e",
-  "sig": "KpP07TZnDCwYYKQsetXmTfp9jCZwxmJ1VH/oTATXzZzUhd3cxNOfP96QoB/uHNiOG9FWrF3qtOgBnDsyupOECw==",
-  "changelog": "路線分頁新增「貼座標」：貼上一串座標自動產生路線",
+  "version": "1.11.0",
+  "sha256": "97eeef94b7dd02305df2ba841d9a1aa399946a61f7e22ed3828be8e90f5acd2f",
+  "sig": "vc7hl3NUWWpWJFS94KhuZWDtJrsPWqpTU6g8509UwfguFayIxT7o5/BBqcVId540SkueIOVxfhr1rVd9odKUBQ==",
+  "changelog": "說明新增「走路種花／瞬移」一步一步教學；瞬移模式直接點地圖就能設定目標點；小螢幕手機的上一點/清除不再被方向鍵擋住",
   "url": "https://gpsikmin2026.github.io/update/pikmin_web.enc",
   "enc": true
 }
